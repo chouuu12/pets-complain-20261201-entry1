@@ -5,7 +5,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 const LINE =
-  "The doorbell rings, I do my job and bark. She apologises to the stranger like I'm the embarrassing one.";
+  "She put a cone on my head and called it fashion. I have never been so humiliated, and I once ate my own sick.";
 
 const outPath = process.env.MAKEFUN_OUTPUT_DIR
   ? `${process.env.MAKEFUN_OUTPUT_DIR}/entry.txt`
